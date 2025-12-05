@@ -1,4 +1,4 @@
-# ItemSpawner
+# Hitman ItemSpawner
 
 This is ItemSpawner, a mod for Hitman 3!
 
@@ -9,16 +9,4 @@ This is ItemSpawner, a mod for Hitman 3!
 3. Run the game and once in the main menu, press the `~` key (`^` on QWERTZ layouts) and enable `ItemSpawner` from the menu at the top of the screen (you may need to restart your game afterwards).
 4. Enjoy!
 
-## Building
 
-### 1. Clone this repository locally with all submodules.
-
-You can either use `git clone --recurse-submodules` or run `git submodule update --init --recursive` after cloning.
-
-### 2. Install Visual Studio (any edition).
-
-Make sure you install the C++ and game development workloads.
-
-### 3. Open the project in your IDE of choice.
-
-See instructions for [Visual Studio](https://github.com/OrfeasZ/ZHMModSDK/wiki/Setting-up-Visual-Studio-for-development) or [CLion](https://github.com/OrfeasZ/ZHMModSDK/wiki/Setting-up-CLion-for-development).
